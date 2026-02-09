@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* UNCOMMENTED THIS BLOCK: */
+html, body, #root {
+    height: 100%; /* Changed 100vh to 100% to avoid mobile browser address bar issues */
+    width: 100%;
+    overflow: hidden; /* This stops the double scrollbar */
+    margin: 0;
+    padding: 0;
+}
